@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Hackathon Winners Index</title>
+  <meta name="description" content="277 verified hackathon winning projects from 2015 to 2026, each with the problem it tackled, a one-line solution and a source link. Search by category, year and keyword.">
+  <meta property="og:title" content="Hackathon Winners Index">
+  <meta property="og:description" content="277 verified hackathon winners (2015–2026) with problem, solution and source for each.">
+  <meta property="og:type" content="website">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f45c9'/%3E%3Cpath d='M10 7h12v4a6 6 0 0 1-12 0z M14 17h4v4h3v3H11v-3h3z' fill='%23fbefd6'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Public+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top wrap">
+    <div class="eyebrow">Hackathon research · 2015–2026</div>
+    <h1>Hackathon Winners Index</h1>
+    <p class="lede">Verified winning projects from the world's major hackathons. Each entry shows the problem it tackled and a one-line solution, with a link to the page that confirms the win. Star the ones you like, then use "Starred only" to compare your picks.</p>
+    <div class="stats" id="stats" aria-live="polite"></div>
+  </header>
+
+  <div class="bar">
+    <div class="wrap">
+      <div class="controls">
+        <input id="q" type="search" placeholder="Search problems, solutions, tech, events…" aria-label="Search">
+        <select id="year" aria-label="Year"><option value="">All years</option></select>
+        <select id="group" aria-label="Hackathon group"><option value="">All hackathon groups</option></select>
+        <select id="sort" aria-label="Sort">
+          <option value="new">Newest first</option>
+          <option value="old">Oldest first</option>
+          <option value="event">By hackathon</option>
+        </select>
+        <button id="swOnly" class="toggle sw" type="button" aria-pressed="false">&lt;/&gt; Software only</button>
+        <button id="starOnly" class="toggle" type="button" aria-pressed="false">★ Starred only</button>
+      </div>
+      <div class="cats" id="cats" role="group" aria-label="Category"></div>
+      <div class="meta-row"><span id="count">Loading winners…</span><button id="reset" type="button">Clear filters</button></div>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <ol class="list" id="list"></ol>
+    <section class="notes">
+      <h3>About this list</h3>
+      <ul>
+        <li>This is a curated sample, not every winner. No complete archive of hackathon winners exists, so the list covers major events in four groups: US and Canadian student hackathons, Indian and company-run competitions, global open hackathons, and AI-era competitions.</li>
+        <li>Every entry has a source confirming the win, usually a Devpost "Winner" badge or the organiser's announcement. Some placements are marked "placement unclear" or "Finalist" where the source gave no rank.</li>
+        <li>Problem and solution lines are condensed from each project's own write-up. A few rest on thin descriptions, so open the source before you build on one.</li>
+        <li>"Software only" hides projects that needed a custom physical build, such as Arduino or ESP32 boards, robots, drones, sensors or wearables. Apps for off-the-shelf phones, smartwatches and VR/AR headsets count as software.</li>
+        <li>Stars are saved in your own browser only.</li>
+        <li>Use these as inspiration. Judges reward originality, so take a winner's insight and give it a new angle, user group or setting rather than rebuilding the same project.</li>
+      </ul>
+      <p class="downloads">Download the data: <a href="winners.csv" download>winners.csv</a> · <a href="winners.json">winners.json</a></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
